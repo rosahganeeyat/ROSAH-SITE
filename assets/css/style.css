@@ -1,0 +1,10 @@
+body {
+    background-color: lightpink;
+
+}
+
+img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
